@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.deps/
+.browser-profile/
+/.browser-state/
+/result.json
+/result.partial.json
